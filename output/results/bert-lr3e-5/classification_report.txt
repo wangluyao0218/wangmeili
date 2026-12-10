@@ -1,0 +1,21 @@
+                    precision    recall  f1-score   support
+
+        news_story     0.7500    0.7059    0.7273        17
+      news_culture     0.9286    0.8442    0.8844        77
+news_entertainment     0.8981    0.8981    0.8981       108
+       news_sports     0.8727    0.9320    0.9014       103
+      news_finance     0.7083    0.6892    0.6986        74
+        news_house     0.9091    0.8163    0.8602        49
+          news_car     0.9406    0.9596    0.9500        99
+          news_edu     0.9189    0.9189    0.9189        74
+         news_tech     0.8051    0.8333    0.8190       114
+     news_military     0.8833    0.7681    0.8217        69
+       news_travel     0.7761    0.8814    0.8254        59
+        news_world     0.7662    0.7973    0.7815        74
+             stock     0.5556    0.7143    0.6250        14
+  news_agriculture     0.8800    0.8302    0.8544        53
+         news_game     0.8861    0.8750    0.8805        80
+
+          accuracy                         0.8524      1064
+         macro avg     0.8319    0.8309    0.8298      1064
+      weighted avg     0.8550    0.8524    0.8527      1064

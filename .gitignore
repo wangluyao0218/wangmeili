@@ -1,0 +1,22 @@
+# 大型模型与训练权重（超出 GitHub 单文件 100 MB 限制，请用 README 中的命令下载）
+bert-base-chinese/*.safetensors
+bert-base-chinese/*.bin
+bert-base-chinese/*.pt
+output/checkpoints/
+
+# 实验过程日志（由 swanlab 生成，非源码）
+swanlog/
+
+# IDE 与操作系统文件
+.idea/
+.DS_Store
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 密钥与凭证
+.env
+*.pem
